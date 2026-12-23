@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Madhan &amp; Trisha · Engagement</title>
+  <meta name="theme-color" content="#F8DFDD">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&amp;family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=Great+Vibes&amp;display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+
+<body>
+
+  <main>
+    <div id="scrollProgress" class="scroll-progress" aria-hidden="true"></div>
+    <!-- Opening video clip: M&T ring box opens with golden sparkles, then glows into the invitation -->
+    <div id="weiOverlay">
+      <div id="weiVideoStage">
+        <video id="film" src="media/mt_ring_box.mp4#t=1.5" muted playsinline webkit-playsinline preload="auto"
+          aria-hidden="true"></video>
+        <div id="weiTapWrap">
+          <button type="button" id="openBtn" class="wei-open-btn" aria-label="Tap to open the invitation">
+            <span class="wei-open-btn__spark" aria-hidden="true">&#10022;</span>
+            <span class="wei-open-btn__text">Tap to Open</span>
+            <span class="wei-open-btn__spark" aria-hidden="true">&#10022;</span>
+          </button>
+        </div>
+      </div>
+      <div id="weiGlowVeil" class="wei-glow-veil" aria-hidden="true"></div>
+      <button type="button" id="skip" class="wei-skip" aria-label="Skip opening video">Skip</button>
+    </div>
+
+    <!-- After the opening video: the invitation scrolls seamlessly through the blush-rose & gold frames -->
+    <div class="scroller" id="invitation">
+      <!-- Section 1: The invitation inside the cusped gold arch with hanging lanterns -->
+      <section class="invite" id="couple" aria-label="The invitation">
+        <div class="invite__art">
+          <img class="invite__pic" src="media/bg-arch-lanterns.jpg" alt="" width="576" height="1024" decoding="async"
+            loading="lazy">
+          <!-- warm glows on the two hanging lanterns -->
+          <span class="invite__glow invite__glow--l" aria-hidden="true"></span>
+          <span class="invite__glow invite__glow--r" aria-hidden="true"></span>
+          <!-- delicate petals drifting inside the arch -->
+          <span class="invite__petals" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span>
+          <div class="invite__words" id="card"></div>
+        </div>
+      </section>
+
+      <div class="temple">
+        <!-- Section 2: Save the Date inside the floral gold-bordered frame with floral heart scratch card -->
+        <section class="medal" id="date" aria-label="The date">
+          <div class="medal__art">
+            <img class="medal__bg" src="media/bg-frame-floral.jpg" alt="" width="576" height="1024" decoding="async"
+              loading="lazy">
+            <div class="medal__inner">
+              <p class="medal__eyebrow" id="medal-eyebrow"></p>
+              <h2 class="medal__title" id="medal-title"></h2>
+              <span class="medal__rule" aria-hidden="true"></span>
+              <div class="medal__piece">
+                <svg class="medal__clip-defs" width="0" height="0" aria-hidden="true" focusable="false">
+                  <defs>
+                    <clipPath id="heart-clip" clipPathUnits="objectBoundingBox">
+                      <path
+                        d="M 0.500 0.286 C 0.570 0.121, 0.806 0.099, 0.835 0.346 C 0.856 0.536, 0.655 0.726, 0.500 0.869 C 0.345 0.726, 0.144 0.536, 0.165 0.346 C 0.194 0.099, 0.430 0.121, 0.500 0.286 Z" />
+                    </clipPath>
+                  </defs>
+                </svg>
+                <div class="medal__date" id="medal-date"></div>
+                <canvas class="medal__foil" id="medal-foil" width="800" height="710" tabindex="0"
+                  role="button"></canvas>
+                <img class="medal__frame" src="media/heart-frame.png" alt="" width="800" height="710" decoding="async"
+                  loading="lazy">
+                <div class="medal__petals" id="medal-petals" aria-hidden="true"></div>
+                <canvas class="medal__splash" id="medal-splash" width="960" height="852" aria-hidden="true"></canvas>
+              </div>
+              <div class="medal__actions">
+                <p class="medal__hint" id="medal-hint"></p>
+                <button type="button" class="medal__cal" id="medal-cal">
+                  <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path
+                      d="M7 2a1 1 0 0 1 1 1v1h8V3a1 1 0 1 1 2 0v1h1.5A2.5 2.5 0 0 1 22 6.5v13A2.5 2.5 0 0 1 19.5 22h-15A2.5 2.5 0 0 1 2 19.5v-13A2.5 2.5 0 0 1 4.5 4H6V3a1 1 0 0 1 1-1Zm12.5 7h-15v10.5c0 .28.22.5.5.5h14a.5.5 0 0 0 .5-.5V9Z" />
+                  </svg>
+                  <span>Add to Calendar</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Section 3: The countdown hanging gold frames (appears after scratching the date medallion) -->
+        <section class="count count--gated" id="count" aria-label="Countdown" aria-hidden="true">
+          <div class="count__gate">
+            <p class="count__eyebrow">Counting Down to Forever</p>
+            <div class="count__art" id="countdown" role="timer" aria-live="off">
+              <img class="count__pic" src="media/countdown.webp" alt="" width="1200" height="571" decoding="async"
+                loading="lazy">
+            </div>
+          </div>
+        </section>
+
+        <div class="sec-bridge" aria-hidden="true"><span></span><i></i><span></span></div>
+
+        <!-- Section 4: When and where inside the blossom gold arch with the couple proposal illustration -->
+        <section class="venue" id="venue" aria-label="When and where">
+          <div class="venue__art">
+            <img class="venue__pic" src="media/bg-arch-blossom.jpg" alt="" width="576" height="1024" decoding="async"
+              loading="lazy">
+            <div class="venue__words" id="venue-words"></div>
+            <span class="couple-aura couple-aura--venue" aria-hidden="true"></span>
+            <img class="venue__couple" src="media/couple-propose.png"
+              alt="The groom kneeling to place the engagement ring on the bride's finger" width="1024" height="935"
+              decoding="async" loading="lazy">
+          </div>
+        </section>
+
+        <!-- Section 5: Thank you ending inside the floral gold frame with the couple on a floral swing -->
+        <footer class="ending" id="thanks">
+          <div class="ending__art">
+            <img class="ending__pic" src="media/bg-ribbon-clean.jpg" alt="" width="576" height="1024" loading="lazy"
+              decoding="async">
+            <div class="ending__words" id="end-words">
+              <h2 class="ending__title e-in" id="end-title"></h2>
+              <p class="ending__text e-in" id="end-text"></p>
+              <span class="ending__rule e-in" aria-hidden="true"></span>
+              <p class="ending__names e-in" id="end-names"></p>
+              <p class="ending__line e-in" id="end-families"></p>
+              <p class="ending__date e-in" id="end-date"></p>
+            </div>
+            <span class="couple-aura couple-aura--ending" aria-hidden="true"></span>
+            <img class="ending__couple" src="media/couple-swing.png"
+              alt="The couple seated together on a flower-garlanded wooden swing" width="1024" height="935"
+              loading="lazy" decoding="async">
+            <span class="ending__petals" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span>
+          </div>
+          <div class="ending__made">
+            <span class="ending__made-label">Made with love by</span>
+            <a class="ending__chip" href="https://www.instagram.com/vizha_creations/" target="_blank"
+              rel="noopener noreferrer" aria-label="Visit vizha_creations on Instagram">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path
+                  d="M7.5 2h9A5.5 5.5 0 0 1 22 7.5v9a5.5 5.5 0 0 1-5.5 5.5h-9A5.5 5.5 0 0 1 2 16.5v-9A5.5 5.5 0 0 1 7.5 2Zm0 2A3.5 3.5 0 0 0 4 7.5v9A3.5 3.5 0 0 0 7.5 20h9a3.5 3.5 0 0 0 3.5-3.5v-9A3.5 3.5 0 0 0 16.5 4h-9Zm9.75 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z" />
+              </svg>
+              <span>vizha_creations</span>
+            </a>
+          </div>
+        </footer>
+      </div>
+
+      <!-- next: the rest of the invitation -->
+    </div>
+  </main>
+
+  <!-- pause or play the song (shown once it starts, only when content.js has one) -->
+  <button class="music-btn" id="music-btn" type="button" aria-label="Pause the music" aria-pressed="true" hidden>
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+      <path d="M12 21s-7-4.4-7-10.2A4.1 4.1 0 0 1 12 8a4.1 4.1 0 0 1 7 2.8C19 16.6 12 21 12 21z" fill="#F7D9D3"
+        stroke="#B0766E" stroke-width="1.3" stroke-linejoin="round" />
+      <path d="M12 8.3c-.6-2.2.3-4 2.4-5" fill="none" stroke="#7C9A6A" stroke-width="1.3" stroke-linecap="round" />
+    </svg>
+  </button>
+
+  <div id="butterflyLayer" class="butterfly-layer" aria-hidden="true"></div>
+
+  <script src="content.js"></script>
+  <script src="assets/lib/dv.js"></script>
+  <!-- smooth scrolling on computers -->
+  <script src="assets/lib/vendor/lenis.min.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
